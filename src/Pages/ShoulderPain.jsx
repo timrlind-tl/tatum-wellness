@@ -2,10 +2,10 @@ import React from "react";
 import { Helmet } from "react-helmet-async";
 import InnerBanner from "../Components/InnerBanner";
 import ContentSection from "../Components/ContentSection";
-import Shoulder1 from '../assets/images/Shoulder1.webp';
-import Shoulder2 from '../assets/images/Shoulder2.webp';
-import Shoulder3 from '../assets/images/Shoulder3.webp';
-import Shoulder4 from '../assets/images/Shoulder4.webp';
+import Shoulder1 from '../assets/images/shoulder1.webp';
+import Shoulder2 from '../assets/images/shoulder2.webp';
+import Shoulder3 from '../assets/images/shoulder3.webp';
+import Shoulder4 from '../assets/images/shoulder4.webp';
 import OtherServices from "../Components/OtherServices";
 
 function ShoulderPain() {
